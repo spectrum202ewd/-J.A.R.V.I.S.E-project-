@@ -133,5 +133,5 @@ python HEAD/main.py
 
 **Ashish Kumar** — [@spectrum202ewd](https://github.com/spectrum202ewd)
 
-> *This project is actively being developed. Star ⭐ the repo to follow progress!*
+> *This project is actively being developed. Star ⭐ the repo to follow progress!**
 
